@@ -1,0 +1,17 @@
+{
+  "name": "Sarah's Toolkit",
+  "url": "https://github.com/omggSarahhwastaken/SarahsToolkit",
+  "repository": "https://github.com/omggSarahhwastaken/SarahsToolkit",
+  "description": "Windows cleanup app with quick and full clean modes, debloat, reversible tweaks and a pc health score.",
+  "kind": "software",
+  "section": "system-tools",
+  "tags": [
+    "cleanup",
+    "debloat",
+    "tweaks"
+  ],
+  "license": "MIT",
+  "platforms": [
+    "windows"
+  ]
+}

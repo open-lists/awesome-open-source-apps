@@ -1,0 +1,17 @@
+{
+  "name": "Playdeck",
+  "url": "https://github.com/omggSarahhwastaken/Playdeck",
+  "repository": "https://github.com/omggSarahhwastaken/Playdeck",
+  "description": "Fullscreen game launcher for Windows with controller support, a continue row and playtime tracking.",
+  "kind": "software",
+  "section": "system-tools",
+  "tags": [
+    "launcher",
+    "games",
+    "controller"
+  ],
+  "license": "MIT",
+  "platforms": [
+    "windows"
+  ]
+}
