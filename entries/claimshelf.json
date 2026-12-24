@@ -1,0 +1,17 @@
+{
+  "name": "ClaimShelf",
+  "url": "https://github.com/Engerran-Software/ClaimShelf",
+  "repository": "https://github.com/Engerran-Software/ClaimShelf",
+  "description": "Windows desktop app that finds and claims free-to-keep games on Epic Games Store, Steam, GOG and IndieGala.",
+  "kind": "software",
+  "section": "system-tools",
+  "tags": [
+    "games",
+    "automation",
+    "privacy"
+  ],
+  "license": "GPL-3.0",
+  "platforms": [
+    "windows"
+  ]
+}
