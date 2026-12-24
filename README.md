@@ -2,7 +2,7 @@
 
 > Open-source apps for everyday use on macOS, Windows, Linux, Android and iOS.
 
-![Entries](https://img.shields.io/badge/entries-31-blue) [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey)](LICENSE)
+![Entries](https://img.shields.io/badge/entries-32-blue) [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey)](LICENSE)
 
 Belongs here: applications that an end user installs on a desktop or a phone, with a public source repository, an open-source licence and a commit in the last 18 months. Does not belong here: libraries, frameworks and SDKs, command-line-only tools, server software that needs its own hosting, and apps whose source is closed or only source-available.
 
@@ -73,6 +73,7 @@ Remote desktop and file transfer between devices on a network.
 
 Utilities, screenshots and system monitors.
 
+- [ClaimShelf](https://katalog.nks-hub.cz/en/entries/claimshelf) - Windows desktop app that finds and claims free-to-keep games on Epic Games Store, Steam, GOG and IndieGala. · [repo](https://github.com/Engerran-Software/ClaimShelf) ![stars](https://img.shields.io/github/stars/Engerran-Software/ClaimShelf?style=flat)
 - [Flameshot](https://katalog.nks-hub.cz/en/entries/flameshot) - Screenshot tool that lets you draw arrows, blur areas and add text to a capture before saving or copying it. · [web](https://flameshot.org/) · [repo](https://github.com/flameshot-org/flameshot) ![stars](https://img.shields.io/github/stars/flameshot-org/flameshot?style=flat)
 - [Microsoft PowerToys](https://katalog.nks-hub.cz/en/entries/microsoft-powertoys) - Set of Windows utilities that includes a window tiling tool, a keyboard remapper, a bulk file renamer, a colour picker and a launcher. · [web](https://learn.microsoft.com/windows/powertoys/) · [repo](https://github.com/microsoft/PowerToys) ![stars](https://img.shields.io/github/stars/microsoft/PowerToys?style=flat)
 - [NKS Task Manager](https://katalog.nks-hub.cz/en/entries/nks-task-manager) - Process and system monitor for Windows 10 and 11 with a WinUI 3 interface and a C++ core. · [web](https://nks-hub.cz/reference/repo-nks-taskmgr) · [repo](https://github.com/nks-hub/nks-taskmgr) ![stars](https://img.shields.io/github/stars/nks-hub/nks-taskmgr?style=flat)
