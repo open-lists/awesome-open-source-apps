@@ -2,7 +2,7 @@
 
 > Open-source apps for everyday use on macOS, Windows, Linux, Android and iOS.
 
-![Entries](https://img.shields.io/badge/entries-32-blue) [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey)](LICENSE)
+![Entries](https://img.shields.io/badge/entries-33-blue) [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey)](LICENSE)
 
 Belongs here: applications that an end user installs on a desktop or a phone, with a public source repository, an open-source licence and a commit in the last 18 months. Does not belong here: libraries, frameworks and SDKs, command-line-only tools, server software that needs its own hosting, and apps whose source is closed or only source-available.
 
@@ -80,6 +80,7 @@ Utilities, screenshots and system monitors.
 - [Playdeck](https://katalog.nks-hub.cz/en/entries/playdeck) - Fullscreen game launcher for Windows with controller support, a continue row and playtime tracking. · [repo](https://github.com/omggSarahhwastaken/Playdeck) ![stars](https://img.shields.io/github/stars/omggSarahhwastaken/Playdeck?style=flat)
 - [Sarah's Toolkit](https://katalog.nks-hub.cz/en/entries/sarah-s-toolkit) - Windows cleanup app with quick and full clean modes, debloat, reversible tweaks and a pc health score. · [repo](https://github.com/omggSarahhwastaken/SarahsToolkit) ![stars](https://img.shields.io/github/stars/omggSarahhwastaken/SarahsToolkit?style=flat)
 - [TripleClick](https://katalog.nks-hub.cz/en/entries/tripleclick) - Menu bar app for macOS that turns a three-finger trackpad click into a middle click, with an optional middle-drag. · [repo](https://github.com/wilu222/tripleclick) ![stars](https://img.shields.io/github/stars/wilu222/tripleclick?style=flat)
+- [uvim](https://katalog.nks-hub.cz/en/entries/uvim) - Menu bar app for macOS that adds a system-wide Vim mode to text fields, with operators, motions, counts, search and dot repeat. · [web](https://www.uvim.app/) · [repo](https://github.com/celve/uvim) ![stars](https://img.shields.io/github/stars/celve/uvim?style=flat)
 
 ## Games
 
