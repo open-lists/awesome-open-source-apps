@@ -1,0 +1,11 @@
+{
+  "name": "Clipslurp",
+  "url": "https://github.com/lamama9/clipslurp",
+  "repository": "https://github.com/lamama9/clipslurp",
+  "description": "Chrome extension that downloads the video on the current tab with yt-dlp on your own computer and shows progress in the side panel.",
+  "kind": "software",
+  "section": "media",
+  "tags": ["video", "browser-extension"],
+  "license": "MIT",
+  "platforms": ["windows", "macos", "linux"]
+}
