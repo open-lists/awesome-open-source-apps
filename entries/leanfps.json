@@ -1,0 +1,17 @@
+{
+  "name": "LeanFPS",
+  "url": "https://leanfps.com/",
+  "repository": "https://github.com/Jamailar/leanfps",
+  "description": "Measures the time between frames in Windows games so players can compare a hitch across repeated runs of the same scene.",
+  "kind": "software",
+  "section": "system-tools",
+  "tags": [
+    "monitoring",
+    "performance",
+    "gaming"
+  ],
+  "license": "MIT",
+  "platforms": [
+    "windows"
+  ]
+}
