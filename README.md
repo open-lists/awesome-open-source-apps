@@ -2,7 +2,7 @@
 
 > Open-source apps for everyday use on macOS, Windows, Linux, Android and iOS.
 
-![Entries](https://img.shields.io/badge/entries-34-blue) [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey)](LICENSE)
+![Entries](https://img.shields.io/badge/entries-35-blue) [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey)](LICENSE)
 
 Belongs here: applications that an end user installs on a desktop or a phone, with a public source repository, an open-source licence and a commit in the last 18 months. Does not belong here: libraries, frameworks and SDKs, command-line-only tools, server software that needs its own hosting, and apps whose source is closed or only source-available.
 
@@ -32,6 +32,7 @@ Note-taking apps, outliners and text editors.
 
 To-do lists, time tracking and planners.
 
+- [Lille](https://katalog.nks-hub.cz/en/entries/lille) - Android AI agent with persistent chats, visible browser tasks, encrypted Drive backup and a capped companion wallet; sign-in needs a Fluid wallet username. · [web](https://bitcoin-or-nothing.pages.dev/invite) · [repo](https://github.com/Townsvilledh/free-agent) ![stars](https://img.shields.io/github/stars/Townsvilledh/free-agent?style=flat)
 - [Super Productivity](https://katalog.nks-hub.cz/en/entries/super-productivity) - To-do list with time tracking and a Pomodoro timer that pulls tasks from Jira, GitHub, GitLab and other issue trackers. · [web](https://super-productivity.com/) · [repo](https://github.com/super-productivity/super-productivity) ![stars](https://img.shields.io/github/stars/super-productivity/super-productivity?style=flat)
 - [Tasks.org](https://katalog.nks-hub.cz/en/entries/tasks-org) - Android to-do app with subtasks, tags and location reminders that syncs with Google Tasks, Nextcloud and other CalDAV servers. · [web](https://tasks.org/) · [repo](https://github.com/tasks/tasks) ![stars](https://img.shields.io/github/stars/tasks/tasks?style=flat)
 
