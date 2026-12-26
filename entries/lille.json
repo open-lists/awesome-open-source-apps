@@ -1,0 +1,18 @@
+{
+  "name": "Lille",
+  "url": "https://bitcoin-or-nothing.pages.dev/invite",
+  "repository": "https://github.com/Townsvilledh/free-agent",
+  "description": "Free autonomous AI agent for Android with persistent chats, visible browser tasks, encrypted Drive backup and a capped companion wallet.",
+  "kind": "software",
+  "section": "tasks-planning",
+  "tags": [
+    "ai-agent",
+    "automation",
+    "assistant",
+    "android"
+  ],
+  "license": "AGPL-3.0",
+  "platforms": [
+    "android"
+  ]
+}
