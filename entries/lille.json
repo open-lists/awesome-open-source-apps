@@ -1,8 +1,8 @@
 {
   "name": "Lille",
   "url": "https://bitcoin-or-nothing.pages.dev/invite",
-  "repository": "https://github.com/Townsvilledh/free-agent/tree/v1.0.72",
-  "description": "Free autonomous AI agent for Android with persistent chats, visible browser tasks, encrypted Drive backup and a capped companion wallet.",
+  "repository": "https://github.com/Townsvilledh/free-agent",
+  "description": "Android AI agent with persistent chats, visible browser tasks, encrypted Drive backup and a capped companion wallet; sign-in needs a Fluid wallet username.",
   "kind": "software",
   "section": "tasks-planning",
   "tags": [
