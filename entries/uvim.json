@@ -1,0 +1,17 @@
+{
+  "name": "uvim",
+  "url": "https://www.uvim.app/",
+  "repository": "https://github.com/celve/uvim",
+  "description": "Menu bar app for macOS that adds a system-wide Vim mode to text fields, with operators, motions, counts, search and dot repeat.",
+  "kind": "software",
+  "section": "system-tools",
+  "tags": [
+    "keyboard",
+    "vim",
+    "menu-bar"
+  ],
+  "license": "GPL-3.0",
+  "platforms": [
+    "macos"
+  ]
+}
