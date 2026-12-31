@@ -1,0 +1,17 @@
+{
+  "name": "Niwcast",
+  "url": "https://rmoura98.github.io/niwcast-website/",
+  "repository": "https://github.com/RMoura98/niwcast",
+  "description": "Keyboard launcher for Windows with app search, a calculator, clipboard history, emoji and quicklinks.",
+  "kind": "software",
+  "section": "system-tools",
+  "tags": [
+    "launcher",
+    "clipboard",
+    "keyboard"
+  ],
+  "license": "AGPL-3.0-only",
+  "platforms": [
+    "windows"
+  ]
+}
