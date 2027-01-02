@@ -1,0 +1,16 @@
+{
+  "name": "Glide",
+  "url": "https://getglide.gitlab.io/",
+  "repository": "https://github.com/CoderPiyush07/glide",
+  "description": "Screen recorder and editor for Windows with auto-zoom on clicks, a smoothed cursor and offline English captions.",
+  "kind": "software",
+  "section": "media",
+  "tags": [
+    "screen-capture",
+    "video"
+  ],
+  "license": "MIT",
+  "platforms": [
+    "windows"
+  ]
+}
