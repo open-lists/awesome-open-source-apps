@@ -2,7 +2,7 @@
 
 > Open-source apps for everyday use on macOS, Windows, Linux, Android and iOS.
 
-![Entries](https://img.shields.io/badge/entries-38-blue) [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey)](LICENSE)
+![Entries](https://img.shields.io/badge/entries-39-blue) [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey)](LICENSE)
 
 Belongs here: applications that an end user installs on a desktop or a phone, with a public source repository, an open-source licence and a commit in the last 18 months. Does not belong here: libraries, frameworks and SDKs, command-line-only tools, server software that needs its own hosting, and apps whose source is closed or only source-available.
 
@@ -50,6 +50,7 @@ Messengers and clients for chat and calls.
 Players, recorders and converters for audio and video.
 
 - [Clipslurp](https://github.com/lamama9/clipslurp) - Chrome extension that downloads the video on the current tab with yt-dlp on your own computer and shows progress in the side panel. · [catalog](https://katalog.nks-hub.cz/en/entries/clipslurp) · [repo](https://github.com/lamama9/clipslurp) ![stars](https://img.shields.io/github/stars/lamama9/clipslurp?style=flat)
+- [Glide](https://getglide.gitlab.io/) - Screen recorder and editor for Windows with auto-zoom on clicks, a smoothed cursor and offline English captions. · [catalog](https://katalog.nks-hub.cz/en/entries/glide) · [web](https://getglide.gitlab.io/) · [repo](https://github.com/CoderPiyush07/glide) ![stars](https://img.shields.io/github/stars/CoderPiyush07/glide?style=flat)
 - [HandBrake](https://handbrake.fr/) - Converts video files and discs to MP4, MKV or WebM using presets for common devices. · [catalog](https://katalog.nks-hub.cz/en/entries/handbrake) · [web](https://handbrake.fr/) · [repo](https://github.com/HandBrake/HandBrake) ![stars](https://img.shields.io/github/stars/HandBrake/HandBrake?style=flat)
 - [Kdenlive](https://kdenlive.org/) - Non-linear video editor with proxy clips, nested sequences, keyframed audio and video effects, color scopes and subtitles with automatic transcription. · [catalog](https://katalog.nks-hub.cz/en/entries/kdenlive) · [web](https://kdenlive.org/) · [repo](https://github.com/KDE/kdenlive) ![stars](https://img.shields.io/github/stars/KDE/kdenlive?style=flat)
 - [Live Recorder Studio](https://studio.ianlab.net.eu.org/) - Windows app that previews and records TikTok LIVE streams to local MP4s, with auto-record and trimming; needs cookies from a signed-in TikTok session. · [catalog](https://katalog.nks-hub.cz/en/entries/live-recorder-studio) · [web](https://studio.ianlab.net.eu.org/) · [repo](https://github.com/fervids/Live-Recorder-Studio) ![stars](https://img.shields.io/github/stars/fervids/Live-Recorder-Studio?style=flat)
